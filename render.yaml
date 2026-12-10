@@ -1,0 +1,30 @@
+services:
+  - type: web
+    name: recruitment-erp-api
+    env: docker
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    region: frankfurt
+    plan: free
+    branch: main
+    healthCheckPath: /health
+    envVars:
+      - key: ASPNETCORE_ENVIRONMENT
+        value: Production
+      - key: ConnectionStrings__DefaultConnection
+        fromDatabase:
+          name: recruitment-erp-db
+          property: connectionString
+      - key: Jwt__Secret
+        generateValue: true
+      - key: Jwt__Issuer
+        value: RecruitmentERP.Api
+      - key: Jwt__ExpireMinutes
+        value: 480
+
+databases:
+  - name: recruitment-erp-db
+    databaseName: recruitmenterpdb
+    user: recruitmenterpuser
+    plan: free
+    region: frankfurt

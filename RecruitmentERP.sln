@@ -1,0 +1,46 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RecruitmentERP.Domain", "RecruitmentERP.Domain\RecruitmentERP.Domain.csproj", "{B73718EC-CAC7-4416-ACA1-B327B7AC867D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RecruitmentERP.Application", "RecruitmentERP.Application\RecruitmentERP.Application.csproj", "{1BEB0186-57C8-40C3-BC58-67A756749E60}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RecruitmentERP.Infrastructure", "RecruitmentERP.Infrastructure\RecruitmentERP.Infrastructure.csproj", "{7F889DBE-4080-4096-B91C-2B89F5DF53EE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RecruitmentERP.Api", "RecruitmentERP.Api\RecruitmentERP.Api.csproj", "{FFB0FBA1-D895-416E-BD75-E0983F1A8E9C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RecruitmentERP.Tests", "RecruitmentERP.Tests\RecruitmentERP.Tests.csproj", "{1B711FC3-E38E-44A0-B278-E7E2171399F9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B73718EC-CAC7-4416-ACA1-B327B7AC867D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B73718EC-CAC7-4416-ACA1-B327B7AC867D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B73718EC-CAC7-4416-ACA1-B327B7AC867D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B73718EC-CAC7-4416-ACA1-B327B7AC867D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1BEB0186-57C8-40C3-BC58-67A756749E60}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1BEB0186-57C8-40C3-BC58-67A756749E60}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1BEB0186-57C8-40C3-BC58-67A756749E60}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1BEB0186-57C8-40C3-BC58-67A756749E60}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7F889DBE-4080-4096-B91C-2B89F5DF53EE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7F889DBE-4080-4096-B91C-2B89F5DF53EE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7F889DBE-4080-4096-B91C-2B89F5DF53EE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7F889DBE-4080-4096-B91C-2B89F5DF53EE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FFB0FBA1-D895-416E-BD75-E0983F1A8E9C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FFB0FBA1-D895-416E-BD75-E0983F1A8E9C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FFB0FBA1-D895-416E-BD75-E0983F1A8E9C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FFB0FBA1-D895-416E-BD75-E0983F1A8E9C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1B711FC3-E38E-44A0-B278-E7E2171399F9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1B711FC3-E38E-44A0-B278-E7E2171399F9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1B711FC3-E38E-44A0-B278-E7E2171399F9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1B711FC3-E38E-44A0-B278-E7E2171399F9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

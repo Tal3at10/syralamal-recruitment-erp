@@ -1,0 +1,15 @@
+Assignment 1 - ERP Recruitment System
+GitHub: https://github.com/Tal3at10/syralamal-recruitment-erp
+Live Demo: https://predictions-dear-namely-expression.trycloudflare.com/
+API: https://windsor-cinema-court-powell.trycloudflare.com
+
+Assignment 2 - WhatsApp Business API Platform
+GitHub: https://github.com/Tal3at10/whatsapp-business-platform
+Live Demo: https://promised-packed-proud-off.trycloudflare.com/
+API: https://clarke-jesus-spoke-judy.trycloudflare.com
+
+Login:
+Admin: admin@syralamal.com / admin123
+Agent: ahmad@syralamal.com / ahmad123
+
+Note: Live demo runs via Cloudflare Tunnel from my laptop.
